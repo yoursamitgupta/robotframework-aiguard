@@ -7,4 +7,4 @@
 - **PII protection:** Built-in redaction masks emails, phone numbers, API keys, bearer tokens, SSN, PAN, and Aadhaar numbers before logs are persisted.
 
 ## Reporting a Vulnerability
-Report security issues privately to **amitgupta.tci@gmail.com** (48-hour acknowledgment SLA).
+Report security issues privately to **32707843+yoursamitgupta@users.noreply.github.com** (48-hour acknowledgment SLA).
